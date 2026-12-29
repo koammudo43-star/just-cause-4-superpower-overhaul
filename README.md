@@ -1,8 +1,8 @@
 # Just Cause 4 Superpower Overhaul
 
-Rico becomes a caped hero. He flies, stops time and turns it back, shoots heat from his eyes, calls down lightning, swings a tank by its barrel and rips the wing off a jet. The sea gets caves, corals and fish. Made by Claude and 9tailssusanno98.
+Rico becomes a caped hero. He flies, stops time and turns it back, shoots heat from his eyes, calls down lightning, swings a tank by its barrel and flies straight through buildings. A villain with the same powers can come after him. The sea gets caves, corals and fish. Made by Claude and 9tailssusanno98.
 
-**This is a work in progress.** New in 1.1: tanks by the barrel, better lasers, a flying kick and big caves. See the [changelog](CHANGELOG.md).
+**This is a work in progress.** New in 1.2: a villain, flying through buildings, a power wheel, a camera button, and lasers and water that stay in place. See the [changelog](CHANGELOG.md).
 
 **[Download](../../releases/latest)**: one zip for Windows, Linux and Steam Deck.
 
@@ -14,12 +14,15 @@ Rico becomes a caped hero. He flies, stops time and turns it back, shoots heat f
 * **Super speed** on land and water, super jumps, a ground slam and a ground punch.
 * **Powers on LT and RT**: heat vision, lightning hands that bring a storm, wind breath, Crush, and fighting in three styles.
 * **Flying super kick** into a soldier, a car or a helicopter, with a shock wave.
+* **Straight through buildings.** In fast flight he goes in at the front and out at the back, and leaves burning holes. Only he can pass: cars, people and bullets still meet a wall.
+* **Evil Rico**, a villain with your powers. Call him from the menu, in three strengths. He flies, shoots a violet beam, blocks lightning and breaks out of your Crush.
 * **Turn back time.** People stand up again and broken things become whole.
 * **Hands on everything.** Grab people, cars, boats and helicopters, throw them, swing a helicopter by its tail, or land on a jet and rip a wing off.
 * **Tanks by the barrel.** Take a tank by its gun in flight, spin it round, slam it into the ground right and left, and throw it.
-* **Tornadoes**, one or two at a time.
+* **Tornadoes**, one or two at a time. The second one goes its own way.
 * **The sea**: 24 big cave systems with rooms, shafts, ruins and a room with air, about 750 small caves, corals, kelp and sea grass, and bigger fish near you. The hero breathes under water. **On land**: more animals and birds.
 * **Effects in the light of the game**: dust, smoke and spray take the sun, the sky and the haze of the place they are in.
+* **Your camera**: farther back at the press of a button, or moved sideways, up and down.
 * **A menu in the game** with a switch for almost everything: hold LB + RB, or press F8.
 
 ![Heat vision on a satellite dish, lifting a car, a karate kick, Jupiter from space](docs/powers.jpg)
@@ -60,9 +63,11 @@ The programs are not signed, so Windows may warn you the first time: choose *Mor
 | Dive and ground slam | hold B in the air | Ctrl |
 | Super speed | click the left stick | Caps Lock |
 | Super jump | hold A | hold Space |
-| Choose a power | D-pad left and right | |
+| Choose a power | tap D-pad left or right, or hold it for the wheel and point with the right stick | |
 | Use it | LT or RT | right mouse button |
 | Turn back time | hold D-pad down | hold H |
+| Camera farther back | tap D-pad up (three steps, then normal) | |
+| Move the camera | hold D-pad up + right stick | |
 | Grab, then throw | X | G |
 | Flying kick | A in fast flight | Space in fast flight |
 | Dash | Y | Z |
@@ -89,9 +94,9 @@ Every line in the menu says how its power works. Your settings are in `hero.ini`
 * **The game crashes near the coast:** switch off *Underwater caves* in the manager. The caves are the newest part and have been tested the least.
 * **Report a problem:** open an issue and add `hero.log` from the game folder and `hero.log` from `SuperpowerOverhaul/hero`.
 
-## Update from 1.0
+## Update from 1.1 or 1.0
 
-Close the game, drag everything in the new zip into the game folder and replace the files. Then start the manager once, so it builds the new caves. To keep your own settings, don't replace `hero.ini`.
+Close the game, drag everything in the new zip into the game folder and replace the files. Coming from 1.0, start the manager once as well, so it builds the big caves. To keep your own settings, don't replace `hero.ini`.
 
 ## Uninstall
 
@@ -99,8 +104,8 @@ Switch the mods off in the manager. Then delete `xinput9_1_0.dll`, `JC4Hero.addo
 
 ## What was tested
 
-* Played on a Steam Deck with the Steam version of the game, in the version this one was made from. That covers flying, tanks by the barrel, the flying kick, the lasers on people and things, turning back time and the big caves.
-* **Only tested outside the game so far:** cutting a wing off with the lasers, the fix for the blimp crash, and the corrected corals, kelp and sea grass.
+* Played on a Steam Deck with the Steam version of the game, in the version this one was made from. That covers flying, the lasers, two tornadoes, flying through buildings, tanks by the barrel, the flying kick, turning back time and the big caves. Evil Rico was fought in the game, but the way he flies has been changed since.
+* **Only tested outside the game so far:** Evil Rico's new flying, the camera button, the power wheel, cutting a wing off with the lasers, the fix for the blimp crash, and the corrected corals, kelp and sea grass.
 * This download keeps its files in the game folder instead of on our Deck. That was tested outside the game. **It has not been tried on a real Windows PC yet.** If you do, please open an issue and tell us how it went.
 
 ## Credits

@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.2 (2026-12-29)
+Hero mod 23.2.
+
+**New**
+* Flying through buildings: in fast flight he goes through walls and leaves burning holes, with chunks, smoke and dust. The holes are only to be seen: cars, bullets and people still meet a wall. Turning back time closes them. Switch: *Powers one by one*, or `p_smash` in `hero.ini`.
+* Evil Rico, a villain with your powers. Menu page *Villain*: call him, send him away, easy, normal or hard. All your powers work on him. He sometimes blocks lightning, and he holds his hand against your Crush. The bullets of the game's own weapons do not hurt him. The way he flies was changed after he was last seen in the game.
+* Power wheel: hold D-pad left or right and point with the right stick. A tap is the next power, as before. Only tested outside the game so far.
+* Camera: tap D-pad up for a step farther back (three steps, then normal). Hold it and use the right stick to move the camera sideways, up or down. Menu page *Camera*. Only tested outside the game so far.
+
+**Fixed**
+* Lasers, burnt lines, splashes, wake, dust and tornadoes could jump away from their place for a moment, by up to 200 pixels. They are now drawn with the camera of the very picture they are in. In a real session of 39,000 pictures they stayed exact.
+* The laser ends where the picture shows the hit, not where it was two pictures ago.
+* The second tornado: a way, a curve and a wind of its own. Its top no longer jumps, things circle it instead of flying straight out, and its wind stops when the game is paused.
+
+**Known**
+* At very high speed, effects that hang on Rico himself can still be a little off for a moment.
+
 ## 1.1 (2026-12-29)
 Hero mod 21.4.
 
