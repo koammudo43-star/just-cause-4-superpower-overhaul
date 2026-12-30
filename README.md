@@ -6,6 +6,15 @@ Rico becomes a caped hero. He flies, stops time and turns it back, shoots heat f
 
 **[Download](../../releases/latest)**: one zip for Windows, Linux and Steam Deck.
 
+> [!IMPORTANT]
+> **Start the mod manager once after you install or update.** Without it, people don't react to your hits the new way, and the sea and animal mods are missing.
+>
+> 1. Close the game and drag everything in the zip into your game folder.
+> 2. In the game folder, open `Just Cause 4 ModManager and Loader` and start the program with the same name. On Linux and Steam Deck, run `./install.sh` there first.
+> 3. Wait until it says it is done, close it, and start the game.
+>
+> The manager is already in the zip. It also has its own page: **[Just Cause 4 ModManager and Loader](https://github.com/koammudo43-star/just-cause-4-modmanager-and-loader)** ([download](https://github.com/koammudo43-star/just-cause-4-modmanager-and-loader/releases/latest)).
+
 ![Hero](docs/hero.jpg)
 
 ## What is in it
@@ -105,7 +114,7 @@ To change them, open the menu: *Keyboard* or *Controller buttons*, choose a line
 
 ## Update from an older version
 
-Close the game, drag everything in the new zip into the game folder and replace the files. **Then start the manager once.** It adds *Hit reactions*, which the new fighting needs. To keep your own settings, don't replace `hero.ini`. Everything new then starts with its normal value.
+Close the game, drag everything in the new zip into the game folder and replace the files. **Then start the [manager](https://github.com/koammudo43-star/just-cause-4-modmanager-and-loader) once.** It adds *Hit reactions*, which the new fighting needs. To keep your own settings, don't replace `hero.ini`. Everything new then starts with its normal value.
 
 ## Uninstall
 
