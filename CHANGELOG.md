@@ -1,5 +1,33 @@
 # Changelog
 
+## 1.3 (2026-12-30)
+Hero mod 23.8.2. **After updating, start the manager once.** It adds the mod *Hit reactions*, which the new fighting needs.
+
+**New**
+* People take blows with their whole body. The head snaps back, they fold over a blow to the belly, stagger backwards, turn away from a hook and go down with the last blow of a row, away from you. Soldiers and townspeople, in all styles. While you hit somebody, they neither shoot nor walk off.
+* The recordings for that are the game's own. They are not in this download: the manager copies them out of your game, and the mod works them out when the game starts.
+* A fourth fighting style, *Flow*. The kicks and punches of Kickboxing and Karate were made anew as well: hips, knees and feet turn with the blow, and it lands on the body.
+* How people go down is a choice: like real people, or with the strength of Superman, then they fly. Menu page *Powers one by one*, lines *Fight*.
+* Blows that miss only make a whoosh.
+* Hold A on the ground: he rises slowly, in a ring of dust. RT + A with the stick still: straight up, very fast. A short tap is the super jump, which has a new motion.
+* B at super speed: he digs in and stops, and the ground breaks open under his feet. Four ways to choose from: menu page *Strength*, line *Run stop*.
+* Hold B with something in his hands: he puts it down gently. In the air he lets it drop. A tank by its barrel and a helicopter by its tail still spin with B.
+* Every key and every controller button of the powers can be changed in the menu: *Keyboard* and *Controller buttons*. All powers can be chosen from the keyboard: V, or 4 to 9. Only tested outside the game so far.
+* The power wheel looks different.
+
+**Changed**
+* The wheel is on D-pad right only. A tap no longer changes the power, and D-pad left belongs to the game again.
+* On a jet: tap X rips a wing off, hold X takes the whole of it, whatever its size.
+* The dash follows where he is going, and he holds torn-off wings properly.
+* In the main menu and while a game loads from there, every button belongs to the game. Only tested outside the game so far.
+
+**Fixed**
+* A torn-off arm was thrown away by the same button press, too fast to see. It stays in his hand until you press X again, and you can follow it as it flies.
+* Effects that hang on Rico himself keep their place at very high speed.
+
+**Known**
+* A bowl or tray he picks up turns in front of his hands.
+
 ## 1.2 (2026-12-29)
 Hero mod 23.2.
 
